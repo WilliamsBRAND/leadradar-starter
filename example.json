@@ -1,1 +1,30 @@
-{"sender":"[Sender]","offer":"[specific service]","zone":"UTC","hour":14,"dailyLimit":5,"live":false,"leads":[{"company":"Sample Studio","name":"Alex","email":"alex@example.com","observation":"your team launched a new onboarding guide","idea":"a two-minute walkthrough for first-time users","approved":false,"events":[]}]}
+{
+  "sender": "Jordan Example",
+  "previousCompany": "Example Works",
+  "result": "cut onboarding time from five days to three by rewriting the welcome emails",
+  "secondResult": "built a dashboard to track where new users dropped off",
+  "experience": "two years",
+  "background": "customer success",
+  "field": "lifecycle marketing",
+  "skills": "email sequencing, audience segmentation and onboarding analytics",
+  "skill": "customer interview notes",
+  "role": "a junior lifecycle marketing role",
+  "portfolio": "https://example.com/work",
+  "profile": "https://example.com/profile",
+  "zone": "UTC",
+  "hour": 14,
+  "dailyLimit": 1,
+  "live": false,
+  "delays": [3, 3],
+  "leads": [{
+    "company": "Sample Studio",
+    "name": "Alex",
+    "email": "alex@example.com",
+    "observation": "you just launched a self-serve trial",
+    "goal": "get more trial users to publish their first project",
+    "application": "identify the step that confuses new users and write a targeted reminder",
+    "sample": "draft two welcome emails for trial users who haven’t published yet",
+    "approved": false,
+    "events": []
+  }]
+}

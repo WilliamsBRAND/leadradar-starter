@@ -26,3 +26,29 @@ l.events=[l.events[0],l.events[0],l.events[0]]
 save()
 assert.equal(lead().status,'complete')
 console.log('Passed review, scheduling, disabled sends, six stop states and completion')
+l.events=[{kind:'sent',time:'2026-01-05T12:00:00Z',thread:'a'}]
+save()
+assert.equal(lead().due,'2026-01-08')
+assert.equal(lead().thread,'a')
+assert.match(lead().body,/part-time/)
+l.events.push({kind:'sent',time:'2026-01-09T12:00:00Z',thread:'a'})
+save()
+assert.equal(lead().due,'2026-01-12')
+assert.match(lead().body,/reviewing it/)
+c.delays=[2,5]
+save()
+assert.equal(lead().due,'2026-01-14')
+l.events.push({kind:'reply',time:'2026-01-10T12:00:00Z'})
+save()
+assert.equal(lead().due,null)
+assert.equal(lead().body,undefined)
+const seq=run('sequence')[0]
+assert.equal(seq.steps.length,3)
+assert.ok(seq.steps.every(t=>t.includes('Alex')&&!t.includes('[missing')))
+delete l.sample
+save()
+assert.match(run('sequence')[0].steps[2],/missing sample/)
+c.delays=[0,3]
+save()
+assert.throws(()=>run())
+console.log('Passed thread, follow-up copy, late sends, custom spacing, reply after step two and validation')

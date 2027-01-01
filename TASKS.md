@@ -15,3 +15,4 @@ When creating the sender task, include the reconciliation block as reference und
 ## Recovery
 
 Pause both tasks and disable live. Check Gmail Sent before editing anything. If Gmail confirms a pending send, record its IDs with the sent command while pending is the last event. For older sends correct the recorded time to the verified ISO timestamp. If conclusively unsent, back up the file and remove only that pending event. Otherwise keep it frozen. A stale ledger.lock can be removed only after confirming no writer is running. Never remove an opt-out to restart a campaign.
+`node radar.mjs sequence` is a proofreading view only. Never use it for eligibility. Use the due date from preview, which applies private.json delays independently after each confirmed send. Never attach files or start a new thread for a follow-up.

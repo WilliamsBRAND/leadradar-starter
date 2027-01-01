@@ -1,5 +1,8 @@
-[
-"Hi {name},\n\nI noticed {observation}. I help teams with {offer}. Would it be useful if I sent a short outline for {idea} at {company}?\n\n{sender}\nIf you'd prefer no further emails, let me know.",
-"Hi {name},\n\nOne way to start with {idea} is to test it with a small group before rolling it out. Would you like a sample plan?\n\n{sender}",
-"Hi {name},\n\nI'll close the loop here. If {idea} becomes useful for {company} later, feel free to reach out.\n\n{sender}"
-]
+{
+  "subject": "Interest in {role} at {company}",
+  "steps": [
+    "Hey {name},\n\nAt {previousCompany}, I {result}. I also {secondResult}.\n\nAfter {experience} in {background}, I’m moving into {field}. I’ve been getting hands-on with {skills}. You can see an example of my work here — {portfolio}\n\nI’m looking for {role} at {company}. I noticed {observation}. I’d like to help your team {goal}.\n\nI’d be happy to do a short practical test so you can see how I work. Would you be open to that?\n\nThanks,\n{sender}\n{profile}",
+    "Hi {name},\n\nOne thing I didn’t mention is that I’m also open to part-time work in {field} at {company}.\n\nI work across {background} and {field}. For example, I could use {skill} to {application}. That could help your team {goal}.\n\nWould a part-time arrangement be useful for your team?\n\nThanks,\n{sender}",
+    "Hi {name},\n\nAt {previousCompany}, I {result}. I’d like to show you how I’d approach something similar at {company}.\n\nAs a short practical test, I could {sample}. Would you be open to reviewing it?\n\nI’ll leave it here if the timing isn’t right.\n\nThanks,\n{sender}"
+  ]
+}
