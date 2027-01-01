@@ -1,0 +1,5 @@
+[
+"Hi {name},\n\nI noticed {observation}. I help teams with {offer}. Would it be useful if I sent a short outline for {idea} at {company}?\n\n{sender}\nIf you'd prefer no further emails, let me know.",
+"Hi {name},\n\nOne way to start with {idea} is to test it with a small group before rolling it out. Would you like a sample plan?\n\n{sender}",
+"Hi {name},\n\nI'll close the loop here. If {idea} becomes useful for {company} later, feel free to reach out.\n\n{sender}"
+]

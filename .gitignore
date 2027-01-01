@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!radar.mjs
+!example.json
+!emails.json
+!TASKS.md
+!test.mjs
