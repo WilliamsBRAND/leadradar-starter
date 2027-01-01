@@ -7,3 +7,16 @@
 !TASKS.md
 !test.mjs
 !SEQUENCE.md
+!dashboard/
+!dashboard/*.md
+!dashboard/*.mjs
+!dashboard/package.json
+!dashboard/src/
+!dashboard/src/*.js
+!dashboard/src/*.mjs
+!dashboard/src/*.css
+!dashboard/src/*.html
+!dashboard/src/*.svg
+!dashboard/src/*.json
+!dashboard/drizzle/
+!dashboard/drizzle/*.sql

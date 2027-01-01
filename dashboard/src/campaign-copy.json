@@ -1,0 +1,23 @@
+{
+  "subject": "",
+  "steps": {
+    "initial": {
+      "label": "Initial outreach",
+      "when": "Email 1",
+      "attachment": "No attachment",
+      "body": ""
+    },
+    "follow": {
+      "label": "First follow-up",
+      "when": "After 3 days",
+      "attachment": "No attachment",
+      "body": ""
+    },
+    "final": {
+      "label": "Final follow-up",
+      "when": "After 3 days",
+      "attachment": "No attachment",
+      "body": ""
+    }
+  }
+}
